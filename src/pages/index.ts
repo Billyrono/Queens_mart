@@ -1,0 +1,9 @@
+export { default as HomePage } from './HomePage';
+export { default as ContactPage } from './ContactPage';
+export { default as TeamPage } from './TeamPage';
+export { default as AboutPage } from './AboutPage';
+export { default as ServicesPage } from './ServicesPage';
+export { default as SupermarketPage } from './SupermarketPage';
+export { default as CafePage } from './CafePage';
+export { default as BoutiquePage } from './BoutiquePage';
+export { default as SparePartsPage } from './SparePartsPage';
