@@ -89,7 +89,7 @@ const Hero: React.FC = () => {
 
     // Animation sequence
     useEffect(() => {
-        let timeout: NodeJS.Timeout;
+        let timeout: ReturnType<typeof setTimeout>;
 
         if (animationPhase === 'image') {
             timeout = setTimeout(() => {
@@ -107,7 +107,7 @@ const Hero: React.FC = () => {
     }, [animationPhase, currentSlide]);
 
     useEffect(() => {
-        let interval: NodeJS.Timeout;
+        let interval: ReturnType<typeof setInterval>;
 
         if (animationPhase === 'typing') {
             interval = typeText();
